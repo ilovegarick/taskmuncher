@@ -1,15 +1,15 @@
-# Life Automation
+# Task Muncher by Theo
 
-Life Automation turns your inbox into a Trello to-do board and walks you through a daily review with Claude. You put tasks on Trello, Claude finds more in your email, and each morning you go through them together. Claude can set up meetings, draft emails for your approval and do research for you.
+Task Muncher fills your Trello board from your inbox and walks you through a daily review with Claude. You put tasks on Trello, Claude finds more in your email, and each morning you go through them together. Claude can set up meetings, draft emails for your approval and do research for you.
 
 ## Install
 
-**In the Claude app:** Settings → Customize → Plugins → Add → Add marketplace, then enter `theo949/life-automation` as the marketplace. Then open Discover, find Life Automation and install it.
+**In the Claude app:** Settings → Customize → Plugins → Add → Add marketplace, then enter `theo949/taskmuncher` as the marketplace. Then open Discover, find Task Muncher and install it.
 
 **In Claude Code:**
 
 ```
-/plugin install life-automation --marketplace theo949/life-automation
+/plugin install theo-taskmuncher --marketplace theo949/taskmuncher
 ```
 
 Before you run `/todo`, check [What you need](#what-you-need) below: Claude's memory and four connectors must be turned on first.
