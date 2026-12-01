@@ -1,15 +1,15 @@
-# Life Automation
+# Task Muncher by Theo
 
-Life Automation turns your inbox into a Trello to-do board and walks you through a daily review with Claude. You put tasks on Trello, Claude finds more in your email, and each morning you go through them together. Claude can set up meetings, draft emails for your approval and do research for you.
+Task Muncher fills your Trello board from your inbox and walks you through a daily review with Claude. You put tasks on Trello, Claude finds more in your email, and each morning you go through them together. Claude can set up meetings, draft emails for your approval and do research for you.
 
 ## Install
 
-**In the Claude app:** Settings → Customize → Plugins → Add → Add marketplace, then enter `theo949/life-automation` as the marketplace. Then open Discover, find Life Automation and install it.
+**In the Claude app:** Settings → Customize → Plugins → Add → Add marketplace, then enter `theo949/taskmuncher` as the marketplace. Then open Discover, find Task Muncher and install it.
 
 **In Claude Code:**
 
 ```
-/plugin install life-automation --marketplace theo949/life-automation
+/plugin install theo-taskmuncher --marketplace theo949/taskmuncher
 ```
 
 Before you run `/todo`, check [What you need](#what-you-need) below: Claude's memory and four connectors must be turned on first.
@@ -143,10 +143,13 @@ The sections are People, Documents, Events, Emails and Others, always in that or
 
 ## Privacy
 
-- Life Automation has no server of its own. Everything runs in your Claude account, through the connectors you approved.
-- It reads your recent email, your Trello board and, if you connect it, your calendar.
+- Life Automation has no server of its own. Everything runs in your Claude account, through the connectors you approved. Nothing is sent to anyone else, and the plugin makes no network calls of its own.
+- **What it reads:** your recent email (Gmail), your Trello board, the Google Docs, Sheets and Slides linked on your cards (Google Drive, read only) and, if you connect it, your calendar. It reads them to find tasks, to prepare your daily review and to tell you what changed.
+- **What it saves, and where:** your settings and what it learns about how you like cards handled are kept in Claude's memory. Your cards, comments and links are kept in Trello. A log sheet, called "Life Automation Log", is kept in your own Google Drive. It holds IDs, dates and short generic codes, not email text.
+- **How long:** until you delete it. Delete the Trello board, the log sheet and the Life Automation entries in Claude's memory (Settings → Your Claude → Memory) and nothing is left.
 - Your home address, if you give one for travel times, is saved in your Claude memory, never in Trello or your sheet. You can enter the nearest metro or bus stop instead.
-- It never sends an email without showing you the exact text first.
+- It never sends an email without showing you the exact text first, and it never labels, archives or deletes your email.
+- It is meant for adults and is not intended for people under 18.
 
 ## Usage
 
@@ -155,10 +158,6 @@ On a paid plan, Life Automation uses your Claude plan's usage, so check Settings
 ## Skills in this plugin
 
 `todo` (entry point), `todo-setup`, `todo-review`, `todo-card`, `todo-capture`, and the helpers `todo-prioritizer`, `todo-discovery`, `todo-prep`, `todo-review-rules`, `todo-review-actions`, `todo-review-scan`, `todo-review-meetings`, `todo-review-debug`, `todo-offline`, `todo-missed` and `todo-logged`.
-
-## Videos
-
-Short walkthrough videos: coming soon.
 
 ## License
 
