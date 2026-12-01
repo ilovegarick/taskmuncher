@@ -4,12 +4,12 @@ Task Muncher fills your Trello board from your inbox and walks you through a dai
 
 ## Install
 
-**In the Claude app:** Settings → Customize → Plugins → Add → Add marketplace, then enter `theo949/life-automation` as the marketplace. Then open Discover, find Task Muncher and install it.
+**In the Claude app:** Settings → Customize → Plugins → Add → Add marketplace, then enter `theo949/taskmuncher` as the marketplace. Then open Discover, find Task Muncher and install it.
 
 **In Claude Code:**
 
 ```
-/plugin install theo-taskmuncher --marketplace theo949/life-automation
+/plugin install theo-taskmuncher --marketplace theo949/taskmuncher
 ```
 
 Before you run `/todo`, check [What you need](#what-you-need) below: Claude's memory and four connectors must be turned on first.
