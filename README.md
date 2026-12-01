@@ -143,10 +143,13 @@ The sections are People, Documents, Events, Emails and Others, always in that or
 
 ## Privacy
 
-- Life Automation has no server of its own. Everything runs in your Claude account, through the connectors you approved.
-- It reads your recent email, your Trello board and, if you connect it, your calendar.
+- Life Automation has no server of its own. Everything runs in your Claude account, through the connectors you approved. Nothing is sent to anyone else, and the plugin makes no network calls of its own.
+- **What it reads:** your recent email (Gmail), your Trello board, the Google Docs, Sheets and Slides linked on your cards (Google Drive, read only) and, if you connect it, your calendar. It reads them to find tasks, to prepare your daily review and to tell you what changed.
+- **What it saves, and where:** your settings and what it learns about how you like cards handled are kept in Claude's memory. Your cards, comments and links are kept in Trello. A log sheet, called "Life Automation Log", is kept in your own Google Drive. It holds IDs, dates and short generic codes, not email text.
+- **How long:** until you delete it. Delete the Trello board, the log sheet and the Life Automation entries in Claude's memory (Settings → Your Claude → Memory) and nothing is left.
 - Your home address, if you give one for travel times, is saved in your Claude memory, never in Trello or your sheet. You can enter the nearest metro or bus stop instead.
-- It never sends an email without showing you the exact text first.
+- It never sends an email without showing you the exact text first, and it never labels, archives or deletes your email.
+- It is meant for adults and is not intended for people under 18.
 
 ## Usage
 
@@ -155,10 +158,6 @@ On a paid plan, Life Automation uses your Claude plan's usage, so check Settings
 ## Skills in this plugin
 
 `todo` (entry point), `todo-setup`, `todo-review`, `todo-card`, `todo-capture`, and the helpers `todo-prioritizer`, `todo-discovery`, `todo-prep`, `todo-review-rules`, `todo-review-actions`, `todo-review-scan`, `todo-review-meetings`, `todo-review-debug`, `todo-offline`, `todo-missed` and `todo-logged`.
-
-## Videos
-
-Short walkthrough videos: coming soon.
 
 ## License
 

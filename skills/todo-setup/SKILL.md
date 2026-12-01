@@ -188,8 +188,6 @@ Paid (put a blank line between the paragraphs):
 > Shortcuts:
 > - Type "review this card" to review just the card you have open.
 > - Type `tc:` to quickly add something to a card. For example: `tc: talked to my dentist, he set a follow-up for Wed at 11`. I'll add it to the right card and suggest next steps, like a calendar event.
->
-> Quick walkthrough videos: [coming soon]
 
 If the user chose weekdays only and tomorrow is a Saturday or Sunday, say "Starting Monday" instead of "Starting tomorrow".
 
@@ -205,8 +203,6 @@ Non-paid:
 > - Type `tc:` to quickly add something to a card. For example: `tc: talked to my dentist, he set a follow-up for Wed at 11`. I'll add it to the right card and suggest next steps, like a calendar event.
 >
 > With a paid plan I can run every morning before you sit down, so your review opens instantly.
->
-> Quick walkthrough videos: [coming soon]
 
 If any essential build step failed: stop, tell the user plainly what worked and what did not, save progress and the stage, and say that /todo will pick up where it left off.
 
