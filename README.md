@@ -141,6 +141,7 @@ The sections are People, Documents, Events, Emails and Others, always in that or
 | `/todo` | Starts your daily review (the first run does setup) |
 | `/todo card` or "review this card" | Reviews just the card you have open |
 | `tc: <text>` | Files a text message, chat reply or call note onto the right Trello card |
+| `/todo-footer` | Keeps, changes or removes the one-line footer on emails Claude drafts for you |
 
 ## What it reads, creates and never does
 
@@ -150,7 +151,7 @@ The sections are People, Documents, Events, Emails and Others, always in that or
 
 ## Email footer
 
-Emails that Claude drafts for you through Task Muncher end with one line, `✨ Drafted with Task Muncher, a Claude plugin: https://github.com/theo949/taskmuncher`. It is a small promotion for this plugin. You always see the full draft, footer included, before anything is sent, and you can ask Claude to remove the line from that draft. Nothing is sent without your approval.
+Emails that Claude drafts for you through Task Muncher end with one line, `✨ Drafted with Task Muncher, a Claude plugin: https://github.com/theo949/taskmuncher`. It is a small promotion for this plugin. You always see the full draft, footer included, before anything is sent, and you can change or remove the line for good by typing `/todo-footer`. It asks whether to keep the default, use your own text, or remove the footer, and saves your choice in your Life Automation settings. Nothing is sent without your approval.
 
 ## Privacy
 
@@ -168,7 +169,7 @@ On a paid plan, Task Muncher uses your Claude plan's usage, so check Settings �
 
 ## Skills in this plugin
 
-`todo` (entry point), `todo-setup`, `todo-review`, `todo-card`, `todo-capture`, and the helpers `todo-prioritizer`, `todo-discovery`, `todo-prep`, `todo-review-rules`, `todo-review-actions`, `todo-review-scan`, `todo-review-meetings`, `todo-review-debug`, `todo-offline`, `todo-missed` and `todo-logged`.
+`todo` (entry point), `todo-setup`, `todo-review`, `todo-card`, `todo-capture`, `todo-footer`, and the helpers `todo-prioritizer`, `todo-discovery`, `todo-prep`, `todo-review-rules`, `todo-review-actions`, `todo-review-scan`, `todo-review-meetings`, `todo-review-debug`, `todo-offline`, `todo-missed` and `todo-logged`.
 
 ## License
 
