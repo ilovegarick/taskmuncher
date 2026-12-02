@@ -1,7 +1,7 @@
 {
   "name": "theo-taskmuncher",
   "displayName": "Task Muncher by Theo",
-  "version": "0.2.12",
+  "version": "0.2.13",
   "description": "Fill your Trello board from your inbox and review it every morning with Claude.",
   "author": {
     "name": "theo949"
@@ -11,5 +11,6 @@
     "todo",
     "inbox",
     "tasks"
-  ]
+  ],
+  "privacyPolicyUrl": "https://github.com/theo949/taskmuncher#privacy"
 }
