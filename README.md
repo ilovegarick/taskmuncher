@@ -24,7 +24,7 @@ In Claude, open **Settings → Your Claude → Memory** and switch on **Generate
 - **Google Sheets** (a separate connector from Google Drive)
 - Optional: **Google Calendar**, so tasks can become calendar events
 
-Each connector asks you to approve what Claude may do. See [Permissions to allow](#permissions-to-allow) for what to tick and why.
+Each connector asks you to approve what Claude may do. See [Permissions Task Muncher uses](#permissions-task-muncher-uses) for what each one is for.
 
 ### Step 4: Install Task Muncher
 
@@ -51,9 +51,9 @@ To turn it on, open **Settings → Your Claude → Memory** and switch on **Gene
 
 That switch lets Claude generate memory from all your chats, not only Task Muncher. To limit it, open **Your memory → Manage** to see, edit or delete anything Claude has saved. Task Muncher only needs its own entries, named "Life Automation settings" and "Life Automation learnings". Your home address is saved there, never in Trello or your sheet.
 
-### Permissions to allow
+### Permissions Task Muncher uses
 
-Each connector asks you to approve what Claude may do. Here is what to tick and why.
+Each connector shows its own permission screen. These are the specific permissions Task Muncher uses and what each is for. You decide what to approve, and each item says what stops working if you decline it.
 
 - **Trello:** pick your workspace, and leave both **Read** ("Let AI agents view your existing work and use it as context, without creating or changing anything") and **Write** ("Let AI agents create and update work on your behalf, using the same permissions you already have") checked. Setup needs both to build your board. If the workspace list says "No workspace available", create a free workspace at trello.com first. Being a guest on someone else's board isn't enough.
 - **Gmail:** tick the first two boxes.
@@ -141,12 +141,17 @@ The sections are People, Documents, Events, Emails and Others, always in that or
 | `/todo` | Starts your daily review (the first run does setup) |
 | `/todo card` or "review this card" | Reviews just the card you have open |
 | `tc: <text>` | Files a text message, chat reply or call note onto the right Trello card |
+| `/todo-footer` | Keeps, changes or removes the one-line footer on emails Claude drafts for you |
 
 ## What it reads, creates and never does
 
 - **Reads:** your recent email (on a paid plan you choose how far back for the first scan, on a free plan it's the last 7 days), your Trello board and, optionally, your calendar. See [How the email scan works](#how-the-email-scan-works).
 - **Creates:** a Trello board with cards and comments, a Google Sheet log and, on paid plans, a daily schedule.
 - **Never:** sends an email without showing you the exact text first.
+
+## Email footer
+
+Emails that Claude drafts for you through Task Muncher end with one line, `✨ Drafted with Task Muncher, a Claude plugin: https://github.com/theo949/taskmuncher`. It is a small promotion for this plugin. You always see the full draft, footer included, before anything is sent, and you can change or remove the line for good by typing `/todo-footer`. It asks whether to keep the default, use your own text, or remove the footer, and saves your choice in your Life Automation settings. Nothing is sent without your approval.
 
 ## Privacy
 
@@ -164,7 +169,7 @@ On a paid plan, Task Muncher uses your Claude plan's usage, so check Settings �
 
 ## Skills in this plugin
 
-`todo` (entry point), `todo-setup`, `todo-review`, `todo-card`, `todo-capture`, and the helpers `todo-prioritizer`, `todo-discovery`, `todo-prep`, `todo-review-rules`, `todo-review-actions`, `todo-review-scan`, `todo-review-meetings`, `todo-review-debug`, `todo-offline`, `todo-missed` and `todo-logged`.
+`todo` (entry point), `todo-setup`, `todo-review`, `todo-card`, `todo-capture`, `todo-footer`, and the helpers `todo-prioritizer`, `todo-discovery`, `todo-prep`, `todo-review-rules`, `todo-review-actions`, `todo-review-scan`, `todo-review-meetings`, `todo-review-debug`, `todo-offline`, `todo-missed` and `todo-logged`.
 
 ## License
 
