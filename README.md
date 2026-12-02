@@ -147,7 +147,7 @@ The sections are People, Documents, Events, Emails and Others, always in that or
 
 - **Reads:** your recent email (on a paid plan you choose how far back for the first scan, on a free plan it's the last 7 days), your Trello board and, optionally, your calendar. See [How the email scan works](#how-the-email-scan-works).
 - **Creates:** a Trello board with cards and comments, a Google Sheet log and, on paid plans, a daily schedule.
-- **Never:** sends an email without showing you the exact text first.
+- **Never:** sends an email without showing you the exact text first. It also never controls your web browser, signs in to websites, fills in forms or handles your passwords. When a task needs a website, it gives you the link and you do that step yourself.
 
 ## Email footer
 

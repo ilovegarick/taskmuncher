@@ -20,7 +20,7 @@ An offline job is research or writing the user does not want to wait for. The re
 The wrap-up message lists the queue in one line: `🌙 Offline: <each job, one short clause>, once we're done here` (the wrap-up icon line, see Step 5 in `todo-review`). Then, after the Write queue flush report is in and before the closing message, create ONE scheduled task with the same scheduling tool the router uses for the helper tasks (load it with ToolSearch if it is deferred):
 - name `Offline jobs <YYYY-MM-DD>`, a one-time run about 3 minutes from now (`run_once_at`, UTC), no folders, no computer needed;
 - the prompt below, filled in with the jobs (all of them in the order the user queued them);
-- leave the approval setting unset. Read it in the result: if the task does not approve automatically, add one line to the closing message: `Heads up: the offline task may stop and wait for your approval. Set "Offline jobs <date>" to Automatically approve in its settings if your organization allows it.`
+- leave the approval setting unset. If the result says the task does not approve automatically, add one line to the closing message: `Heads up: the offline task may stop and wait for your approval in its own session.`
 - if creating the task fails, the closing message says `Offline jobs didn't start: <reason>. Say "retry" and I'll give it another go.`
 
 A stopped review still starts the jobs the user already queued. A review closed before the wrap-up does not start them.
