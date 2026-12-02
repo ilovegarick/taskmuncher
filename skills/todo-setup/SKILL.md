@@ -120,7 +120,7 @@ If the address is skipped, say nothing more now (the review skips travel events 
 
 ## Phase 3: Build
 
-Save `setup_stage` = build. As each piece finishes, save it in the memory file as `build_board`, `build_sheet` or `build_scan` = done. On resume, skip every piece that is already done and carry on with the next. Never create a second board, sheet or set of cards. Send one status message: "Setting up your Trello board and log sheet. One moment. If Claude asks permission to use a connector, choose 'Always allow' so setup doesn't stop and wait." Then run the build steps below. Steps A, B and C run at the same time:
+Save `setup_stage` = build. As each piece finishes, save it in the memory file as `build_board`, `build_sheet` or `build_scan` = done. On resume, skip every piece that is already done and carry on with the next. Never create a second board, sheet or set of cards. Send one status message: "Setting up your Trello board and log sheet. One moment. If Claude asks permission to use a connector, approve the specific permissions listed in the README so setup can continue." Then run the build steps below. Steps A, B and C run at the same time:
 
 - If you have a way to run work in the background (a subagent), start one to do A and B while you do C. Wait for it before writing any cards.
 - If not, issue A's and B's tool calls in the same turn as C's first Gmail searches, so they run in parallel, and carry on with the scan.
@@ -181,7 +181,7 @@ Paid (put a blank line between the paragraphs):
 >
 > Type /todo any time to go through your tasks. Starting tomorrow, Claude will also do the prep work, so your review is ready by [time] and opens faster.
 >
-> Tips: the first time I use each connector, Claude asks your permission. Choose "Always allow" so reviews don't stop to ask every time.
+> Tips: the first time I use each connector, Claude may ask your permission. Approve only what you are comfortable with. The README lists the specific permissions Task Muncher uses, and anything you decline is asked again when it comes up.
 >
 > Best experience: open Trello in Chrome with the Claude extension. You'll see your board and Claude side by side.
 >
@@ -196,7 +196,7 @@ Non-paid:
 >
 > Type /todo whenever you want a review. Each run starts with a quick scan of your email and a re-rank of your cards, so give it a minute or two before the first card appears.
 >
-> Tips: the first time I use each connector, Claude asks your permission. Choose "Always allow" so reviews don't stop to ask every time.
+> Tips: the first time I use each connector, Claude may ask your permission. Approve only what you are comfortable with. The README lists the specific permissions Task Muncher uses, and anything you decline is asked again when it comes up.
 >
 > Shortcuts:
 > - Type "review this card" to review just the card you have open.
