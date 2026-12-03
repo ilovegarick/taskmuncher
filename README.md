@@ -146,7 +146,7 @@ The sections are People, Documents, Events, Emails and Others, always in that or
 ## What it reads, creates and never does
 
 - **Reads:** your recent email (on a paid plan you choose how far back for the first scan, on a free plan it's the last 7 days), your Trello board and, optionally, your calendar. See [How the email scan works](#how-the-email-scan-works).
-- **Creates:** a Trello board with cards and comments, a Google Sheet log and, on paid plans, a daily schedule.
+- **Creates:** a Trello board with cards and comments, a Google Sheet log, Google Docs for longer `#offline` results and, on paid plans, a daily schedule. If you connect Calendar and approve it, it also creates meeting and travel events, and removes a meeting you tell it to remove.
 - **Never:** sends an email without showing you the exact text first. It also never controls your web browser, signs in to websites, fills in forms or handles your passwords. When a task needs a website, it gives you the link and you do that step yourself.
 
 ## Email footer
@@ -155,7 +155,11 @@ Emails that Claude drafts for you through Task Muncher end with one line, `✨ D
 
 ## Privacy
 
-- Task Muncher has no server of its own. Everything runs in your Claude account, through the connectors you approved. Nothing is sent to anyone else, and the plugin makes no network calls of its own.
+- Task Muncher has no server of its own and no third-party service. It runs in your Claude account, through the connectors you approved. Two features also use Claude's web search and fetch tools, and they send text to public websites through those tools:
+  - **Travel times:** the meeting address and your saved home address (or the stop you entered) are used to look up a public transport route.
+  - **`#offline` research jobs:** the search terms of a job you queue are looked up on the web.
+
+  Emails go only to the people you approve, in the exact text you saw. Nothing else is sent to anyone.
 - **What it reads:** your recent email (Gmail), your Trello board, the Google Docs, Sheets and Slides linked on your cards (Google Drive, read only) and, if you connect it, your calendar. It reads them to find tasks, to prepare your daily review and to tell you what changed.
 - **What it saves, and where:** your settings and what it learns about how you like cards handled are kept in Claude's memory. Your cards, comments and links are kept in Trello. A log sheet, called "Life Automation Log", is kept in your own Google Drive. It holds IDs, dates and short generic codes, not email text.
 - **How long:** until you delete it. Delete the Trello board, the log sheet and the entries named "Life Automation settings" and "Life Automation learnings" in Claude's memory (Settings → Your Claude → Memory) and nothing is left.
